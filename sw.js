@@ -1,5 +1,5 @@
 // Offline-first Service Worker for ColorOS PWA & 5G font/asset caching
-const CACHE_NAME = 'shigang-pwa-v5';
+const CACHE_NAME = 'shigang-pwa-v6';
 
 self.addEventListener('install', (event) => {
   self.skipWaiting();
